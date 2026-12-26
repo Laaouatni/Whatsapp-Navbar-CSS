@@ -1,4 +1,5 @@
 # WhatsApp Navbar with HTML, CSS and JavaScript
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/Whatsapp-Navbar-CSS)
 
 A small, static interface experiment inspired by WhatsApp's mobile navigation. It focuses on the interaction between a three-item tab bar and horizontally arranged page panels: selecting a tab moves the active underline and slides the matching panel into view.
 
